@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ceo3gcnpw2xc4"]
+
+[ext_resource type="PackedScene" uid="uid://05xu1cf53l0w" path="res://object/scene/ice/bears/scene.tscn" id="1_20i2j"]
+[ext_resource type="Texture2D" uid="uid://bpjxu24qm2pwa" path="res://graphics/interface/laptop/1_interface UP.png" id="2_it4tf"]
+[ext_resource type="Texture2D" uid="uid://eaap1vnsl3im" path="res://graphics/interface/laptop/2_interface left.png" id="3_70lfm"]
+[ext_resource type="Texture2D" uid="uid://sxv6aput1yym" path="res://graphics/character/585_Caracter5 big.png" id="4_70lfm"]
+[ext_resource type="Texture2D" uid="uid://cu0kao2dmgc0j" path="res://graphics/interface/laptop/4_interface BOTTOM.png" id="4_k0d75"]
+[ext_resource type="Texture2D" uid="uid://dtjvi6ag13iok" path="res://graphics/interface/laptop/3_interface right.png" id="5_xhaa1"]
+
+[node name="1Plan1" type="Node2D" unique_id=1591292848]
+
+[node name="Scene" parent="." unique_id=888090159 instance=ExtResource("1_20i2j")]
+position = Vector2(960, 540)
+scale = Vector2(3.05, 3.05)
+
+[node name="2InterfaceLeft" type="Sprite2D" parent="." unique_id=539198183]
+position = Vector2(7.5, 583.99994)
+scale = Vector2(1, 3.104762)
+texture = ExtResource("3_70lfm")
+
+[node name="3InterfaceRight" type="Sprite2D" parent="." unique_id=1202922453]
+position = Vector2(1913, 561)
+scale = Vector2(1, 3.1746032)
+texture = ExtResource("5_xhaa1")
+
+[node name="585Caracter5Big" type="Sprite2D" parent="." unique_id=1921830264]
+position = Vector2(44, 42)
+texture = ExtResource("4_70lfm")
+
+[node name="1InterfaceUp" type="Sprite2D" parent="." unique_id=1563338081]
+position = Vector2(960, 50)
+texture = ExtResource("2_it4tf")
+
+[node name="4InterfaceBottom" type="Sprite2D" parent="." unique_id=1802611273]
+position = Vector2(960, 1043)
+texture = ExtResource("4_k0d75")

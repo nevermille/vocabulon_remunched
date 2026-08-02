@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://dh3wl24w5dyxp"]
+
+[ext_resource type="Script" uid="uid://lfxxpggrta5u" path="res://script/interaction/hideout.gd" id="1_qofhm"]
+[ext_resource type="Texture2D" uid="uid://go0sj7ewp2y3" path="res://graphics/scene/ice/bears/bears_36.png" id="1_to5ka"]
+[ext_resource type="Texture2D" uid="uid://cyg3y8b0p0tmr" path="res://graphics/scene/ice/bears/bears_07.png" id="2_qofhm"]
+[ext_resource type="Texture2D" uid="uid://dgcq51u86cyx7" path="res://graphics/scene/ice/bears/bears_08.png" id="3_u51em"]
+[ext_resource type="Texture2D" uid="uid://y63ypx3ya4w3" path="res://graphics/scene/ice/bears/bears_09.png" id="4_5a4y2"]
+[ext_resource type="Texture2D" uid="uid://wgi0dj3smcma" path="res://graphics/scene/ice/bears/bears_10.png" id="5_d57nl"]
+[ext_resource type="Texture2D" uid="uid://c2legui0dqvkd" path="res://graphics/scene/ice/bears/bears_11.png" id="6_rshi3"]
+[ext_resource type="Texture2D" uid="uid://e3rh256p4cq1" path="res://graphics/scene/ice/bears/bears_12.png" id="7_hl4bm"]
+[ext_resource type="Texture2D" uid="uid://b4hw8ct3nb5ln" path="res://graphics/scene/ice/bears/bears_13.png" id="8_mkhlr"]
+[ext_resource type="Texture2D" uid="uid://cjalqwmpxs34g" path="res://graphics/scene/ice/bears/bears_14.png" id="9_f0n7o"]
+[ext_resource type="Texture2D" uid="uid://da1e3jqkumqj5" path="res://graphics/scene/ice/bears/bears_15.png" id="10_h3vfp"]
+[ext_resource type="Texture2D" uid="uid://b8svm5838o2l3" path="res://graphics/scene/ice/bears/bears_16.png" id="11_w3btj"]
+[ext_resource type="Texture2D" uid="uid://42po2n2bunir" path="res://graphics/scene/ice/bears/bears_17.png" id="12_rpsir"]
+[ext_resource type="Texture2D" uid="uid://bpedqdhhmc0g6" path="res://graphics/scene/ice/bears/bears_18.png" id="13_7buhr"]
+[ext_resource type="Texture2D" uid="uid://b10255kdvgj8r" path="res://graphics/scene/ice/bears/bears_19.png" id="14_xm5q2"]
+[ext_resource type="Texture2D" uid="uid://bwjbyg0fjb5rt" path="res://graphics/scene/ice/bears/bears_20.png" id="15_ne1kc"]
+[ext_resource type="Texture2D" uid="uid://c28ytu5mamduk" path="res://graphics/scene/ice/bears/bears_21.png" id="16_3ckqy"]
+[ext_resource type="Texture2D" uid="uid://d2ykabg6w8dju" path="res://graphics/scene/ice/bears/bears_22.png" id="17_2u5hj"]
+[ext_resource type="Texture2D" uid="uid://bxgled3wy7tpn" path="res://graphics/scene/ice/bears/bears_23.png" id="18_lf6yd"]
+[ext_resource type="Texture2D" uid="uid://8mjmdad851ur" path="res://graphics/scene/ice/bears/bears_24.png" id="19_jumyx"]
+[ext_resource type="Texture2D" uid="uid://cphrxbscsodmi" path="res://graphics/scene/ice/bears/bears_25.png" id="20_ib4yb"]
+[ext_resource type="Texture2D" uid="uid://cl7gfr8obxy55" path="res://graphics/scene/ice/bears/bears_26.png" id="21_8ow4p"]
+[ext_resource type="Texture2D" uid="uid://cjcvlsi6ybdoq" path="res://graphics/scene/ice/bears/bears_27.png" id="22_3o4pi"]
+[ext_resource type="Texture2D" uid="uid://b5kvladpe3cpo" path="res://graphics/scene/ice/bears/bears_28.png" id="23_6c5vh"]
+[ext_resource type="Texture2D" uid="uid://cl2qjukm040wh" path="res://graphics/scene/ice/bears/bears_29.png" id="24_h6dot"]
+[ext_resource type="Texture2D" uid="uid://cl7v241pouqjd" path="res://graphics/scene/ice/bears/bears_30.png" id="25_e2dmh"]
+[ext_resource type="Texture2D" uid="uid://bbsel4hcbas8" path="res://graphics/scene/ice/bears/bears_31.png" id="26_5xi6t"]
+[ext_resource type="Texture2D" uid="uid://cxq0xsyo4ebqo" path="res://graphics/scene/ice/bears/bears_32.png" id="27_k2h36"]
+[ext_resource type="Texture2D" uid="uid://cvuuoj2uxgren" path="res://graphics/scene/ice/bears/bears_33.png" id="28_ggr6e"]
+[ext_resource type="Texture2D" uid="uid://ctik375p68isf" path="res://graphics/scene/ice/bears/bears_34.png" id="29_gatqb"]
+[ext_resource type="Texture2D" uid="uid://cny3af45h1toe" path="res://graphics/scene/ice/bears/bears_35.png" id="30_u8us8"]
+[ext_resource type="Texture2D" uid="uid://67a5heel4dpx" path="res://graphics/scene/ice/bears/bears_00.png" id="31_skdkk"]
+[ext_resource type="Texture2D" uid="uid://cyf5yaborjar8" path="res://graphics/scene/ice/bears/bears_01.png" id="32_l1wkc"]
+[ext_resource type="Texture2D" uid="uid://dru60n8niofr0" path="res://graphics/scene/ice/bears/bears_02.png" id="33_ef36w"]
+[ext_resource type="Texture2D" uid="uid://c0h1xk1g48b3k" path="res://graphics/scene/ice/bears/bears_03.png" id="34_bdccl"]
+[ext_resource type="Texture2D" uid="uid://64fq7a5fu2fu" path="res://graphics/scene/ice/bears/bears_04.png" id="35_pyexb"]
+[ext_resource type="Texture2D" uid="uid://ciqwu2m4b421i" path="res://graphics/scene/ice/bears/bears_05.png" id="36_hmgst"]
+[ext_resource type="Texture2D" uid="uid://djtakhcl7cj4f" path="res://graphics/scene/ice/bears/bears_06.png" id="37_xfrn0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7q43h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_to5ka")
+}],
+"loop": 1,
+"name": &"revealed",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qofhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_u51em")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5a4y2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d57nl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rshi3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hl4bm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mkhlr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f0n7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_h3vfp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_w3btj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rpsir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7buhr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_xm5q2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ne1kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_3ckqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_2u5hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_lf6yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_jumyx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ib4yb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_8ow4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_3o4pi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_6c5vh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_h6dot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_e2dmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_5xi6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_k2h36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ggr6e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_gatqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_u8us8")
+}],
+"loop": 0,
+"name": &"revealing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_skdkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_l1wkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ef36w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_bdccl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_pyexb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_hmgst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_xfrn0")
+}],
+"loop": 1,
+"name": &"unrevealed",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7q43h"]
+size = Vector2(183, 66)
+
+[node name="Bears" type="Area2D" unique_id=1832688984 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_qofhm")
+hideout_id = null
+sprite = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1721311061]
+sprite_frames = SubResource("SpriteFrames_7q43h")
+animation = &"revealing"
+autoplay = "unrevealed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=687847787]
+position = Vector2(6, -41)
+shape = SubResource("RectangleShape2D_7q43h")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animation_finished"]

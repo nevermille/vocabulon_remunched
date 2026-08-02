@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://05xu1cf53l0w"]
+
+[ext_resource type="Texture2D" uid="uid://bkq4rpxw1780m" path="res://graphics/scene/ice/bears/background.png" id="1_3akwb"]
+[ext_resource type="PackedScene" uid="uid://dh3wl24w5dyxp" path="res://object/scene/ice/bears/bears.tscn" id="2_pwpw6"]
+
+[node name="Scene" type="Node2D" unique_id=888090159]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=33208113]
+texture = ExtResource("1_3akwb")
+
+[node name="Bears" parent="." unique_id=1832688984 instance=ExtResource("2_pwpw6")]
+position = Vector2(97, -45)
