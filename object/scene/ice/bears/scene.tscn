@@ -2,6 +2,19 @@
 
 [ext_resource type="Texture2D" uid="uid://bkq4rpxw1780m" path="res://graphics/scene/ice/bears/background.png" id="1_3akwb"]
 [ext_resource type="PackedScene" uid="uid://dh3wl24w5dyxp" path="res://object/scene/ice/bears/bears.tscn" id="2_pwpw6"]
+[ext_resource type="PackedScene" uid="uid://b5qoygm3yh2d4" path="res://object/scene/ice/bears/right_rock.tscn" id="3_pwpw6"]
+[ext_resource type="PackedScene" uid="uid://cv5b057gtvfky" path="res://object/scene/ice/bears/hole_2.tscn" id="4_8j6we"]
+[ext_resource type="PackedScene" uid="uid://doceain51oiil" path="res://object/scene/ice/bears/hole_1.tscn" id="4_p1ro2"]
+[ext_resource type="AudioStream" uid="uid://c04w085g2yiu3" path="res://sounds/scene/ice/bears/ambiance.ogg" id="5_lxrx7"]
+[ext_resource type="Script" uid="uid://c1hlady2aqihw" path="res://script/interaction/move.gd" id="7_8ht5c"]
+[ext_resource type="Texture2D" uid="uid://supuio3qu7c3" path="res://graphics/interface/cursor/open_west.png" id="8_qsemu"]
+[ext_resource type="Texture2D" uid="uid://cv0h6q5r6i3er" path="res://graphics/interface/cursor/open_east.png" id="9_qsemu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dm1ku"]
+size = Vector2(60, 102)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jtmy"]
+size = Vector2(60, 104)
 
 [node name="Scene" type="Node2D" unique_id=888090159]
 
@@ -10,3 +23,48 @@ texture = ExtResource("1_3akwb")
 
 [node name="Bears" parent="." unique_id=1832688984 instance=ExtResource("2_pwpw6")]
 position = Vector2(97, -45)
+hideout_id = 10201
+
+[node name="RightRock" parent="." unique_id=578579742 instance=ExtResource("3_pwpw6")]
+position = Vector2(255, 112)
+
+[node name="Hole2" parent="." unique_id=134113339 instance=ExtResource("4_8j6we")]
+position = Vector2(-208, 72)
+
+[node name="Hole1" parent="." unique_id=1078583026 instance=ExtResource("4_p1ro2")]
+position = Vector2(-88, 118)
+
+[node name="Ambiance" type="AudioStreamPlayer" parent="." unique_id=50900489]
+stream = ExtResource("5_lxrx7")
+autoplay = true
+parameters/looping = true
+
+[node name="GoToPenguins" type="Area2D" parent="." unique_id=159453476 node_paths=PackedStringArray("clickable_area", "cursor_node")]
+position = Vector2(-280, -17)
+script = ExtResource("7_8ht5c")
+clickable_area = NodePath("CollisionShape2D")
+cursor_node = NodePath("Sprite2D")
+cursor_direction = 3
+movement_id = 1020101
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GoToPenguins" unique_id=486023914]
+shape = SubResource("RectangleShape2D_dm1ku")
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="GoToPenguins" unique_id=715719559]
+texture = ExtResource("8_qsemu")
+
+[node name="GoToSeaLions" type="Area2D" parent="." unique_id=1080718034 node_paths=PackedStringArray("clickable_area", "cursor_node")]
+position = Vector2(280, -17)
+script = ExtResource("7_8ht5c")
+clickable_area = NodePath("CollisionShape2D")
+cursor_node = NodePath("Sprite2D")
+cursor_direction = 2
+movement_id = 1020103
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GoToSeaLions" unique_id=1245796009]
+shape = SubResource("RectangleShape2D_4jtmy")
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="GoToSeaLions" unique_id=801273060]
+texture = ExtResource("9_qsemu")

@@ -3,16 +3,31 @@ extends Area2D
 @export var hideout_id: int
 @export var sprite: AnimatedSprite2D
 
+@export var unrevealed_collision: CollisionShape2D
+
 var status: int = 0
-var cursor: Resource = load("res://graphics/interface/cursor/interact.png")
+
+enum ObjectState { NON_INTERACTABLE, HIDEOUT_UNREVEALED, HIDEOUT_REVEALING, HIDEOUT_REVEALED, DICE_ROLLER }
 
 func _ready() -> void:
+	# Action events
+	mouse_entered.connect(Callable(self, "_on_mouse_entered"))
+	mouse_exited.connect(Callable(self, "_on_mouse_exited"))
+	input_event.connect(Callable(self, "_on_input_event"))
+	
+	# Animation events
+	sprite.animation_finished.connect(Callable(self, "_on_animation_finished"))
+	
 	print("Hideout " + str(hideout_id) + " ready")
 
 func _on_mouse_entered() -> void:
+	if status == 0:
+		Input.set_default_cursor_shape(Input.CursorShape.CURSOR_POINTING_HAND)
+	
 	print("Hideout " + str(hideout_id) + " entered")
 
 func _on_mouse_exited() -> void:
+	Input.set_default_cursor_shape(Input.CursorShape.CURSOR_ARROW)
 	print("Hideout " + str(hideout_id) + " exited")
 
 func _on_animation_finished() -> void:

@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://cv5b057gtvfky"]
+
+[ext_resource type="Script" uid="uid://lfxxpggrta5u" path="res://script/interaction/item.gd" id="1_apynp"]
+[ext_resource type="Texture2D" uid="uid://dhqapj7o8fbeg" path="res://graphics/scene/ice/bears/hole_2.png" id="1_qfd03"]
+[ext_resource type="Texture2D" uid="uid://c0flil5p1rrfb" path="res://graphics/scene/ice/bears/hole_2_cache.png" id="2_ev3u3"]
+[ext_resource type="Texture2D" uid="uid://b70th2y68fxom" path="res://graphics/scene/ice/bears/sea_lion_02.png" id="3_dpp3y"]
+[ext_resource type="Texture2D" uid="uid://d0x0qgngjfjl2" path="res://graphics/scene/ice/bears/sea_lion_03.png" id="4_gv2y0"]
+[ext_resource type="Texture2D" uid="uid://bdeyxrowoi40c" path="res://graphics/scene/ice/bears/sea_lion_04.png" id="5_3pxgw"]
+[ext_resource type="Texture2D" uid="uid://b0wulpdtmh7pq" path="res://graphics/scene/ice/bears/sea_lion_05.png" id="6_t8cqh"]
+[ext_resource type="Texture2D" uid="uid://fp6uukaxsunf" path="res://graphics/scene/ice/bears/sea_lion_06.png" id="7_ewtug"]
+[ext_resource type="Texture2D" uid="uid://btvk2birs615q" path="res://graphics/scene/ice/bears/sea_lion_07.png" id="8_symaj"]
+[ext_resource type="Texture2D" uid="uid://cjn0psa3hhvpm" path="res://graphics/scene/ice/bears/sea_lion_01.png" id="9_8tdhx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4jtmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_dpp3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gv2y0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3pxgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t8cqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ewtug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_symaj")
+}],
+"loop": 2,
+"name": &"revealed",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_8tdhx")
+}],
+"loop": 0,
+"name": &"revealing",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_8tdhx")
+}],
+"loop": 1,
+"name": &"unrevealed",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jtmy"]
+size = Vector2(140.5, 20)
+
+[node name="Hole2" type="Area2D" unique_id=134113339 node_paths=PackedStringArray("sprite", "unrevealed_collision")]
+script = ExtResource("1_apynp")
+hideout_id = 10203
+sprite = NodePath("AnimatedSprite2D")
+unrevealed_collision = NodePath("CollisionShape2D")
+
+[node name="Hole" type="Sprite2D" parent="." unique_id=1054576162]
+texture = ExtResource("1_qfd03")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=240418341]
+position = Vector2(0, -5)
+sprite_frames = SubResource("SpriteFrames_4jtmy")
+animation = &"revealed"
+autoplay = "unrevealed"
+frame_progress = 0.34918395
+
+[node name="Cache" type="Sprite2D" parent="." unique_id=634322722]
+position = Vector2(-2, 12)
+texture = ExtResource("2_ev3u3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=904441245]
+position = Vector2(-0.25, 6)
+shape = SubResource("RectangleShape2D_4jtmy")

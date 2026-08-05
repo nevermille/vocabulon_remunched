@@ -1,0 +1,244 @@
+[gd_scene format=3 uid="uid://vxpjl0o0ksqv"]
+
+[ext_resource type="Texture2D" uid="uid://eaap1vnsl3im" path="res://graphics/interface/laptop/2_interface left.png" id="1_ofpuo"]
+[ext_resource type="Texture2D" uid="uid://dtjvi6ag13iok" path="res://graphics/interface/laptop/3_interface right.png" id="2_x3xyk"]
+[ext_resource type="Texture2D" uid="uid://sxv6aput1yym" path="res://graphics/character/585_Caracter5 big.png" id="3_fxwqq"]
+[ext_resource type="Texture2D" uid="uid://bpjxu24qm2pwa" path="res://graphics/interface/laptop/1_interface UP.png" id="4_ald5j"]
+[ext_resource type="Texture2D" uid="uid://cu0kao2dmgc0j" path="res://graphics/interface/laptop/4_interface BOTTOM.png" id="5_mguj4"]
+[ext_resource type="Texture2D" uid="uid://bhsygvct7qj7i" path="res://graphics/interface/dice/dice_face_00.png" id="6_7odf1"]
+[ext_resource type="Texture2D" uid="uid://d2kncnifol8cl" path="res://graphics/interface/dice/dice_rolling_01.png" id="6_b4uq3"]
+[ext_resource type="Texture2D" uid="uid://bui2xpp8cp3sh" path="res://graphics/interface/dice/dice_rolling_02.png" id="7_qnsn2"]
+[ext_resource type="Texture2D" uid="uid://670xv5xxvbtp" path="res://graphics/interface/dice/dice_face_01.png" id="7_sim1v"]
+[ext_resource type="Texture2D" uid="uid://0ns8ks8se2yw" path="res://graphics/interface/dice/dice_face_02.png" id="8_rdugp"]
+[ext_resource type="Texture2D" uid="uid://cxo7ps058qrte" path="res://graphics/interface/dice/dice_rolling_03.png" id="8_smr52"]
+[ext_resource type="Texture2D" uid="uid://dmat1sjcgu8o4" path="res://graphics/interface/dice/dice_rolling_04.png" id="9_7odf1"]
+[ext_resource type="Texture2D" uid="uid://v18rmbk3ou0" path="res://graphics/interface/dice/dice_rolling_05.png" id="10_sim1v"]
+[ext_resource type="Texture2D" uid="uid://dw32idefk1go6" path="res://graphics/interface/dice/dice_rolling_06.png" id="11_rdugp"]
+[ext_resource type="Texture2D" uid="uid://6306a7t6jvpp" path="res://graphics/interface/dice/dice_rolling_07.png" id="12_f8ibw"]
+[ext_resource type="Texture2D" uid="uid://dcowt5dh0f2oe" path="res://graphics/interface/dice/dice_rolling_08.png" id="13_5pxwp"]
+[ext_resource type="Script" uid="uid://qob4qcuhb5hv" path="res://script/interface/dice_manager.gd" id="17_f8ibw"]
+[ext_resource type="Texture2D" uid="uid://bf000bf2uc0i8" path="res://graphics/interface/laptop/map_button_off.png" id="18_rdugp"]
+[ext_resource type="Texture2D" uid="uid://bfmy2h67sg0sf" path="res://graphics/interface/laptop/map_button_on.png" id="19_f8ibw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4jtmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7odf1")
+}],
+"loop": 1,
+"name": &"display_0",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_sim1v")
+}],
+"loop": 1,
+"name": &"display_1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_rdugp")
+}],
+"loop": 1,
+"name": &"display_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_b4uq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qnsn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_smr52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7odf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sim1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rdugp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_f8ibw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5pxwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_smr52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7odf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sim1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rdugp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_f8ibw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5pxwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_smr52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7odf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sim1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rdugp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_f8ibw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5pxwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_smr52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7odf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sim1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rdugp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_f8ibw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5pxwp")
+}],
+"loop": 0,
+"name": &"rolling",
+"speed": 20.0
+}]
+
+[node name="LaptopUi" type="CanvasLayer" unique_id=1729876168]
+
+[node name="LeftFrame" type="TextureRect" parent="." unique_id=2036849175]
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 15.0
+grow_vertical = 2
+texture = ExtResource("1_ofpuo")
+
+[node name="RightFrame" type="TextureRect" parent="." unique_id=776521614]
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("2_x3xyk")
+
+[node name="AvatarDisplay" type="TextureRect" parent="." unique_id=1982760701]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = -0.004
+anchor_top = -0.005
+anchor_right = -0.004
+anchor_bottom = -0.004
+texture = ExtResource("3_fxwqq")
+
+[node name="TopFrame" type="TextureRect" parent="." unique_id=922664082]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 101.0
+grow_horizontal = 2
+texture = ExtResource("4_ald5j")
+
+[node name="BottomFrame" type="TextureRect" parent="." unique_id=577442537]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -74.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("5_mguj4")
+
+[node name="CodeWordDisplay" type="RichTextLabel" parent="." unique_id=1351620739]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.067
+anchor_top = 0.027
+anchor_right = 0.225
+anchor_bottom = 0.065
+bbcode_enabled = true
+text = "[color=#1e3528][font_size=29] T[color=#FFC349]A[/color]BLE[/font_size][/color]"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreDisplay" type="RichTextLabel" parent="." unique_id=457295266]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.234
+anchor_top = 0.026
+anchor_right = 0.37
+anchor_bottom = 0.065
+bbcode_enabled = true
+text = "[color=#1e3528][font_size=29]2800[/font_size][/color]"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NotificationDisplay" type="RichTextLabel" parent="." unique_id=1686350737]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.48
+anchor_top = 0.026
+anchor_right = 0.99
+anchor_bottom = 0.065
+bbcode_enabled = true
+text = "[color=#1e3528][font_size=20]Vers les studios de cinéma, le plateau de tournage, ce passage est ouvert[/font_size][/color]"
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="." unique_id=1617557567]
+custom_minimum_size = Vector2(63, 63)
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control" unique_id=1768908296]
+sprite_frames = SubResource("SpriteFrames_4jtmy")
+animation = &"rolling"
+autoplay = "rolling"
+centered = false
+script = ExtResource("17_f8ibw")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1188930159]
+anchors_preset = -1
+anchor_left = 0.245
+anchor_top = 0.963
+anchor_right = 0.275
+anchor_bottom = 0.99
+texture_normal = ExtResource("18_rdugp")
+texture_pressed = ExtResource("19_f8ibw")
+texture_hover = ExtResource("19_f8ibw")

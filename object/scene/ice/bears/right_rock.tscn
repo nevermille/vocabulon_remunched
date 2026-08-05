@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b5qoygm3yh2d4"]
+
+[ext_resource type="Texture2D" uid="uid://e7pqm46k5l8b" path="res://graphics/scene/ice/bears/right_rock.png" id="1_pcifk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4jtmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_pcifk")
+}],
+"loop": 1,
+"name": &"main",
+"speed": 5.0
+}]
+
+[node name="RightRock" type="Node2D" unique_id=578579742]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1728952822]
+sprite_frames = SubResource("SpriteFrames_4jtmy")
+animation = &"main"

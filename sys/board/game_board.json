@@ -1,0 +1,10 @@
+[
+  {
+	"id": 102,
+	"world": "ice",
+	"place": "bears",
+	"hideouts": [10201, 10202, 10203, 10204, 10205],
+	"moves": [1020101, 1020103],
+	"resource": "res://object/scene/ice/bears/scene.tscn"
+  }
+]

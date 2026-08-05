@@ -15,6 +15,11 @@ run/main_scene="uid://ceo3gcnpw2xc4"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+AppManager="*uid://bf2e5v0epvk60"
+GameManager="*uid://7s5be45kuldb"
+
 [display]
 
 window/size/viewport_width=1920
@@ -29,6 +34,7 @@ mouse_cursor/custom_image="null"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
 textures/default_filters/anisotropic_filtering_level=4
